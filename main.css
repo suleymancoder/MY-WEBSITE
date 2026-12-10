@@ -1,0 +1,289 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Merriweather Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+header h1 {
+  text-align: center;
+  display: flex;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  padding: 10px;
+  color: #a1a0a0;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-left: 50px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+h1:hover {
+  color: #fff;
+  transition: all 0.3s ease-in-out;
+}
+.navbar {
+  display: flex;
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+  color: #a4a3a3;
+}
+
+.navbar ul li a:hover {
+  transition: all 0.3s ease-in-out;
+  color: #e0dbdb;
+}
+.hero-section {
+  position: relative;
+  background:
+    linear-gradient(rgba(92, 77, 66, 0.8), rgba(92, 77, 66, 0.8)),
+    url("https://startbootstrap.github.io/startbootstrap-creative/assets/img/bg-masthead.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  display: block;
+  color: #fff;
+}
+
+.hero-content {
+  text-align: center;
+  padding-top: 15vh;
+  width: 100%;
+  color: #fff;
+  font-size: 2.325rem;
+  padding-bottom: 24px 24px;
+}
+
+.hero-content p {
+  color: #ffffffbf;
+  font-size: 1.125rem;
+  padding-top: 24px 24px;
+  margin: 50px;
+}
+
+button {
+  border-radius: 30px;
+  background-color: #f4623a;
+  padding: 10px;
+  border: none;
+  font-size: 1.2rem;
+  padding-top: 20px;
+}
+
+.btn {
+  color: #f2f4f2;
+  margin: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #d13f17;
+  transition: all 0.3s ease-in-out;
+  color: #fff;
+}
+
+.another-hero {
+  width: 100%;
+  height: 85vh;
+  background-color: #f4623a;
+  text-align: center;
+  padding: 100px;
+  color: #fff;
+  font-size: 22px;
+}
+
+.another-hero h3 {
+  padding: 20px;
+  margin: 10px;
+  font-size: 32px;
+}
+.another-hero p {
+  font-size: 16px;
+  color: #ffffffbf;
+}
+.btn1 {
+  background-color: #f2f4f2;
+  margin: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 18px;
+  font-style: bold;
+}
+
+.btn1:hover {
+  transition: all 0.3s ease-in-out;
+  background-color: #d7d1d1;
+  font-style: bold;
+}
+
+/* .section {
+  text-align: center;
+  width: 70%;
+  height: 100vh;
+  display: flex;
+}
+
+.section h2 {
+  margin: 10px;
+}
+
+.section .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 50px;
+  padding: 50px;
+} */
+
+.grid-templetes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+}
+
+.grid-templetes img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.dowload {
+  background-color: #212529;
+  width: 100%;
+  height: 70vh;
+  text-align: center;
+  align-items: center;
+  color: #ffffff;
+  padding: 100px;
+}
+
+.dowload h2 {
+  font-size: 32px;
+  padding: 10px;
+}
+
+.contact {
+  text-align: center;
+  padding: 100px;
+  justify-content: center;
+  margin: 10px;
+}
+
+form {
+  border: 1px solid rgb(170, 173, 170);
+}
+
+.contact form {
+  width: calc(100% + 190px);
+  margin-left: -95px;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-family: Georgia, serif;
+}
+
+.contact form input,
+.contact form textarea {
+  width: 100%;
+  border: 1px solid #d5d5d5;
+  border-radius: 10px;
+  padding: 24px 20px;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  color: #212529;
+  outline: none;
+}
+
+.contact form input {
+  height: 30px;
+}
+
+.contact form textarea {
+  height: 140px;
+  resize: vertical;
+}
+
+.contact form input::placeholder,
+.contact form textarea::placeholder {
+  color: #212529;
+  opacity: 1;
+}
+
+.contact form input:focus,
+.contact form textarea:focus {
+  border-color: #f4623a;
+}
+
+.contact form .btn {
+  width: 100%;
+  height: 60px;
+  margin: 0;
+  padding: 15px;
+  border-radius: 30px;
+  background-color: #f4623a;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  border: 1px solid #c2bfbf;
+  padding: 30px;
+}
